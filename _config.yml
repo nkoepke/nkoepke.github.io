@@ -1,1 +1,5 @@
-remote_theme: devich/quick@0.0.1
+remote_theme: pages-themes/primer@v0.6.0
+plugins:
+- jekyll-remote-theme # add this line to the plugins list if you already have one
+title: Legal Notice and Privacy Policy
+description: Guess the Outline does not collect any personal data. There are no user accounts, no ads, no tracking, no analytics and no cookies. Game progress is not stored permanently.
