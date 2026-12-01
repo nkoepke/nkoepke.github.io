@@ -41,7 +41,7 @@ Countries, borders, rivers, lakes, railways and roads: Made with Natural Earth. 
 
 Outlines of Andorra, Gibraltar, Guernsey, the Isle of Man, Jersey, Liechtenstein, Luxembourg, Malta, Monaco, San Marino and Vatican City: © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap contributors</a>, Open Database License (ODbL) 1.0. The outlines derived from this data are also available under the ODbL and can be downloaded here: <a href='https://nkoepke.github.io/GuessTheOutline/publication_data/osm_microstates.geojson'>osm_microstates.geojson</a>.
 
-Airports: outlines of runways, taxiways, buildings and grounds © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap contributors</a>, Open Database License (ODbL) 1.0. The airport data derived from it is also available under the ODbL and can be downloaded here: <a href='https://nkoepke.github.io/GuessTheOutline/publication_data/airports/'>airport data</a>. Airport list: <a href='https://ourairports.com'>OurAirports</a> (public domain); names and passenger numbers: <a href='https://www.wikidata.org'>Wikidata</a> (CC0).
+Airports: outlines of runways, taxiways, buildings and grounds © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap contributors</a>, Open Database License (ODbL) 1.0. The airport data derived from it is also available under the ODbL and can be downloaded here: <a href='https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/airports'>airport data</a>. Airport list: <a href='https://ourairports.com'>OurAirports</a> (public domain); names and passenger numbers: <a href='https://www.wikidata.org'>Wikidata</a> (CC0).
 
 ## Borders and territories
 
