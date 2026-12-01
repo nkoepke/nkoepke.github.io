@@ -2,46 +2,54 @@
 
 Information pursuant to § 5 DDG (German Digital Services Act)
 
-Nils Köpke
-Benderstr. 52
-40625 Düsseldorf
+Nils Köpke  
+Benderstr. 52  
+40625 Düsseldorf  
 Deutschland
 
-Email: nkoepke.dev@gmail.com
+Email: [nkoepke.dev@gmail.com](mailto:nkoepke.dev@gmail.com)
 
 Responsible for content pursuant to § 18 (2) MStV: Nils Köpke
 
 # Privacy policy
+
 ## In short
 
-Guess the Outline does not collect any personal data. There are no user accounts, no ads, no tracking, no analytics and no cookies. Game progress is not stored permanently.
+The Guess the Outline app does not collect any personal data. There are no user accounts, no ads, no tracking, no analytics and no cookies. Game progress is not stored permanently.
 
 ## Controller
 
-Nils Köpke
-Benderstr. 52
-40625 Düsseldorf
-Deutschland
+Nils Köpke  
+Benderstr. 52  
+40625 Düsseldorf  
+Deutschland  
 Email: nkoepke.dev@gmail.com
 
 ## Android app
 
 The app runs entirely on your device. It has no permission to access the internet and does not transmit any data. Only the selected language and colour scheme are stored, and only locally on your device; they are deleted together with the app. Storing them is necessary for the settings you chose (§ 25 (2) no. 2 TDDDG). If you tap a link, for example in the info text, your browser opens; the privacy policy of the website you visit applies there.
 
+## Web pages for the app
+
+This privacy policy and the pages for downloading the airport and station data are provided via GitHub Pages. Provider: GitHub, Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, USA (GitHub Pages). When you open them, your browser transmits technically necessary data to GitHub's servers, in particular your IP address, date and time, the address requested and the browser identifier. GitHub stores this data in server logs to deliver the pages securely and reliably; we do not receive any access data ourselves and do not use cookies or analytics tools. The legal basis is the legitimate interest in secure provision (Art. 6 (1) (f) GDPR). The data may be transferred to the USA; GitHub is certified under the EU-US Data Privacy Framework. For details see [GitHub's privacy statement](https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement).
+
 ## Your rights
 
-You have the right of access, rectification, erasure and restriction of processing as well as the right to object (Art. 15 to 21 GDPR), and you can lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). As no personal data is stored, there is usually no data about you. For questions, an email to the address above is sufficient.
+You have the right of access, rectification, erasure and restriction of processing as well as the right to object (Art. 15 to 21 GDPR), and you can lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). As the app does not store any personal data, there is usually no data about you. For questions, an email to the address above is sufficient.
 
-Last updated: November 30, 2026
+Last updated: December 1, 2026
 
 # Licences and notes
+
 ## Map data
 
-Countries, borders, rivers, lakes, railways and roads: Made with Natural Earth. Free vector and raster map data @ <a href='https://www.naturalearthdata.com'>naturalearthdata.com</a>. The data is in the public domain; a few faulty names were corrected.
+Countries, borders, rivers, lakes, railways and roads: Made with Natural Earth. Free vector and raster map data @ [naturalearthdata.com](https://www.naturalearthdata.com). The data is in the public domain; a few faulty names were corrected.
 
-Outlines of Andorra, Gibraltar, Guernsey, the Isle of Man, Jersey, Liechtenstein, Luxembourg, Malta, Monaco, San Marino and Vatican City: © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap contributors</a>, Open Database License (ODbL) 1.0. The outlines derived from this data are also available under the ODbL and can be downloaded here: <a href='https://nkoepke.github.io/GuessTheOutline/publication_data/osm_microstates.geojson'>osm_microstates.geojson</a>.
+Outlines of Andorra, Gibraltar, Guernsey, the Isle of Man, Jersey, Liechtenstein, Luxembourg, Malta, Monaco, San Marino and Vatican City: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The outlines derived from this data are also available under the ODbL and can be downloaded here: [osm\_microstates.geojson](https://nkoepke.github.io/GuessTheOutline/publication_data/osm_microstates.geojson).
 
-Airports: outlines of runways, taxiways, buildings and grounds © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap contributors</a>, Open Database License (ODbL) 1.0. The airport data derived from it is also available under the ODbL and can be downloaded here: <a href='https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/airports'>airport data</a>. Airport list: <a href='https://ourairports.com'>OurAirports</a> (public domain); names and passenger numbers: <a href='https://www.wikidata.org'>Wikidata</a> (CC0).
+Airports: outlines of runways, taxiways, buildings and grounds © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The airport data derived from it is also available under the ODbL and can be downloaded here: [airport data](https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/airports). Airport list: [OurAirports](https://ourairports.com) (public domain); names and passenger numbers: [Wikidata](https://www.wikidata.org) (CC0).
+
+Railway stations: tracks, platforms, platform roofs and station buildings © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The station data derived from it is also available under the ODbL and can be downloaded here: [station data](https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/stations). Station list, names and passenger numbers: [Wikidata](https://www.wikidata.org) (CC0).
 
 ## Borders and territories
 
@@ -49,7 +57,7 @@ The depiction of borders, territories and names serves the game only and is no s
 
 ## Icons
 
-Info icon: “information-outline” from Material Design Icons by Pictogrammers, Apache License 2.0 (<a href='https://www.apache.org/licenses/LICENSE-2.0'>licence text</a>). The logo, the loading animation and all other graphics are original works.
+Info icon: “information-outline” from Material Design Icons by Pictogrammers, Apache License 2.0 ([licence text](https://www.apache.org/licenses/LICENSE-2.0)). The logo, the loading animation and all other graphics are original works.
 
 ## Software
 
