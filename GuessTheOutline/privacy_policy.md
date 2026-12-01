@@ -37,14 +37,18 @@ Last updated: November 30, 2026
 # Licences and notes
 ## Map data
 
-Countries, borders, rivers, lakes, railways and roads: Made with Natural Earth. Free vector and raster map data @ naturalearthdata.com. The data is in the public domain; a few faulty names were corrected.
+Countries, borders, rivers, lakes, railways and roads: Made with Natural Earth. Free vector and raster map data @ <a href='https://www.naturalearthdata.com'>naturalearthdata.com</a>. The data is in the public domain; a few faulty names were corrected.
+
+Outlines of Andorra, Gibraltar, Guernsey, the Isle of Man, Jersey, Liechtenstein, Luxembourg, Malta, Monaco, San Marino and Vatican City: © <a href='https://www.openstreetmap.org/copyright'>OpenStreetMap contributors</a>, Open Database License (ODbL) 1.0. The outlines derived from this data are also available under the ODbL and can be downloaded here: <a href='https://nkoepke.github.io/GuessTheOutline/publication_data/osm_microstates.geojson'>osm_microstates.geojson</a>.
 
 ## Borders and territories
 
 The depiction of borders, territories and names serves the game only and is no statement on the legal status of any territory. Distant territories are partly left out (see “Omitted territories”).
-Icons
 
-Info icon: “information-outline” from Material Design Icons by Pictogrammers, Apache License 2.0 (licence text). The logo, the loading animation and all other graphics are original works.
-Software
+## Icons
+
+Info icon: “information-outline” from Material Design Icons by Pictogrammers, Apache License 2.0 (<a href='https://www.apache.org/licenses/LICENSE-2.0'>licence text</a>). The logo, the loading animation and all other graphics are original works.
+
+## Software
 
 The app contains no third-party libraries.
