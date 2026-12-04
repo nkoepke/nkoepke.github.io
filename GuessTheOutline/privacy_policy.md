@@ -51,6 +51,8 @@ Airports: outlines of runways, taxiways, buildings and grounds © [OpenStreetMap
 
 Railway stations: tracks, platforms, platform roofs and station buildings © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The station data derived from it is also available under the ODbL and can be downloaded here: [station data](https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/stations). Station list, names and passenger numbers: [Wikidata](https://www.wikidata.org) (CC0).
 
+Metro networks: lines, stations, water bodies and city boundaries © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The metro data derived from it is also available under the ODbL and can be downloaded here: [metro data](https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/metro).
+
 ## Borders and territories
 
 The depiction of borders, territories and names serves the game only and is no statement on the legal status of any territory. Distant territories are partly left out (see “Omitted territories”).
