@@ -37,7 +37,7 @@ This privacy policy and the pages for downloading the airport and station data a
 
 You have the right of access, rectification, erasure and restriction of processing as well as the right to object (Art. 15 to 21 GDPR), and you can lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). As the app does not store any personal data, there is usually no data about you. For questions, an email to the address above is sufficient.
 
-Last updated: December 1, 2026
+Last updated: December 4, 2026
 
 # Licences and notes
 
@@ -59,7 +59,7 @@ The depiction of borders, territories and names serves the game only and is no s
 
 ## Icons
 
-Info icon: “information-outline” from Material Design Icons by Pictogrammers, Apache License 2.0 ([licence text](https://www.apache.org/licenses/LICENSE-2.0)). The logo, the loading animation and all other graphics are original works.
+Icons: “information-outline”, “map-outline”, “island”, “airplane”, “train”, “shield-check-outline”, “chevron-right”, “earth”, “star” and “download” from Material Design Icons by Pictogrammers, Apache License 2.0 ([licence text](https://www.apache.org/licenses/LICENSE-2.0)). The logo, the loading animation and all other graphics are original works.
 
 ## Software
 
