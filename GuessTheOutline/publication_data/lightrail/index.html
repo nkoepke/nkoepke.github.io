@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Stadtbahn-Daten / Light rail data · Kontur-Kenner</title>
+<style>
+  body { margin: 0; padding: 24px 16px 48px; background: #eef0f5; color: #1c2030; font: 15px/1.5 "Segoe UI", system-ui, sans-serif; }
+  main { max-width: 900px; margin: 0 auto; }
+  h1 { font: 700 1.5rem Georgia, serif; margin: 0 0 8px; }
+  section { background: #fbfbfd; border: 1px solid #cfd3df; border-radius: 8px; padding: 16px 20px; margin-bottom: 16px; }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; }
+  th, td { text-align: left; padding: 4px 8px; border-bottom: 1px solid #e1e4ec; vertical-align: top; }
+  a { color: #1d5f8a; }
+</style>
+</head>
+<body><main>
+<h1>Stadtbahn-Daten / Light rail data</h1>
+<section>
+<p>Stadtbahn-Netze von 32 Städten, wie sie im Spiel Kontur-Kenner verwendet werden: Linien mit Linienfarbe, Stationen, Gewässer (Meer, Seen, Flüsse als Flächen) und Stadtgrenze. Eine GeoJSON-Datei pro Stadt; jedes Feature trägt <code>kind</code> (line, stop, water, boundary). Im Spiel werden die Linien zusätzlich vereinfacht und parallele Linien nebeneinander gezeichnet.</p>
+<p>Light rail networks of 32 cities, as used in the game Guess the Outline: lines with their colours, stations, water (sea, lakes, rivers as areas) and city boundary. One GeoJSON file per city; every feature has <code>kind</code> (line, stop, water, boundary). In the game the lines are additionally simplified and parallel lines are drawn side by side.</p>
+<p><strong>Lizenz / Licence:</strong> © <a href="https://www.openstreetmap.org/copyright">OpenStreetMap-Mitwirkende / contributors</a>, <a href="https://opendatacommons.org/licenses/odbl/1-0/">Open Database License (ODbL) 1.0</a>.</p>
+</section>
+<section>
+<table>
+<tr><th>Datei / file</th><th>Stadt / city</th><th>Linien / lines</th><th>Stationen / stations</th><th>Größe / size</th></tr>
+<tr><td><a href="almada.geojson">almada.geojson</a></td><td>Almada</td><td>3</td><td>19</td><td>110 KB</td></tr>
+<tr><td><a href="bielefeld.geojson">bielefeld.geojson</a></td><td>Bielefeld</td><td>4</td><td>63</td><td>166 KB</td></tr>
+<tr><td><a href="charleroi.geojson">charleroi.geojson</a></td><td>Charleroi</td><td>4</td><td>48</td><td>244 KB</td></tr>
+<tr><td><a href="chemnitz.geojson">chemnitz.geojson</a></td><td>Chemnitz</td><td>4</td><td>73</td><td>431 KB</td></tr>
+<tr><td><a href="cleveland.geojson">cleveland.geojson</a></td><td>Cleveland</td><td>4</td><td>35</td><td>93 KB</td></tr>
+<tr><td><a href="dallas.geojson">dallas.geojson</a></td><td>Dallas</td><td>4</td><td>65</td><td>793 KB</td></tr>
+<tr><td><a href="denver.geojson">denver.geojson</a></td><td>Denver</td><td>6</td><td>57</td><td>411 KB</td></tr>
+<tr><td><a href="duesseldorf.geojson">duesseldorf.geojson</a></td><td>Düsseldorf</td><td>12</td><td>165</td><td>627 KB</td></tr>
+<tr><td><a href="edmonton.geojson">edmonton.geojson</a></td><td>Edmonton</td><td>3</td><td>29</td><td>166 KB</td></tr>
+<tr><td><a href="fortaleza.geojson">fortaleza.geojson</a></td><td>Fortaleza</td><td>3</td><td>22</td><td>199 KB</td></tr>
+<tr><td><a href="frankfurt.geojson">frankfurt.geojson</a></td><td>Frankfurt</td><td>9</td><td>84</td><td>241 KB</td></tr>
+<tr><td><a href="guadalajara.geojson">guadalajara.geojson</a></td><td>Guadalajara</td><td>3</td><td>37</td><td>62 KB</td></tr>
+<tr><td><a href="hannover.geojson">hannover.geojson</a></td><td>Hanover</td><td>15</td><td>196</td><td>594 KB</td></tr>
+<tr><td><a href="houston.geojson">houston.geojson</a></td><td>Houston</td><td>3</td><td>40</td><td>166 KB</td></tr>
+<tr><td><a href="karlsruhe.geojson">karlsruhe.geojson</a></td><td>Karlsruhe</td><td>11</td><td>282</td><td>1653 KB</td></tr>
+<tr><td><a href="kuala-lumpur.geojson">kuala-lumpur.geojson</a></td><td>Kuala Lumpur</td><td>4</td><td>91</td><td>419 KB</td></tr>
+<tr><td><a href="los-angeles.geojson">los-angeles.geojson</a></td><td>Los Angeles</td><td>4</td><td>93</td><td>485 KB</td></tr>
+<tr><td><a href="macau.geojson">macau.geojson</a></td><td>Macau</td><td>3</td><td>15</td><td>106 KB</td></tr>
+<tr><td><a href="montreal.geojson">montreal.geojson</a></td><td>Montreal</td><td>3</td><td>23</td><td>386 KB</td></tr>
+<tr><td><a href="pittsburgh.geojson">pittsburgh.geojson</a></td><td>Pittsburgh</td><td>3</td><td>50</td><td>168 KB</td></tr>
+<tr><td><a href="portland.geojson">portland.geojson</a></td><td>Portland</td><td>5</td><td>85</td><td>819 KB</td></tr>
+<tr><td><a href="porto.geojson">porto.geojson</a></td><td>Porto</td><td>7</td><td>85</td><td>354 KB</td></tr>
+<tr><td><a href="sacramento.geojson">sacramento.geojson</a></td><td>Sacramento</td><td>3</td><td>56</td><td>216 KB</td></tr>
+<tr><td><a href="salt-lake-city.geojson">salt-lake-city.geojson</a></td><td>Salt Lake City</td><td>3</td><td>52</td><td>224 KB</td></tr>
+<tr><td><a href="san-francisco.geojson">san-francisco.geojson</a></td><td>San Francisco</td><td>7</td><td>119</td><td>212 KB</td></tr>
+<tr><td><a href="san-jose.geojson">san-jose.geojson</a></td><td>San Jose</td><td>3</td><td>59</td><td>413 KB</td></tr>
+<tr><td><a href="stuttgart.geojson">stuttgart.geojson</a></td><td>Stuttgart</td><td>16</td><td>203</td><td>547 KB</td></tr>
+<tr><td><a href="sydney.geojson">sydney.geojson</a></td><td>Sydney</td><td>4</td><td>58</td><td>409 KB</td></tr>
+<tr><td><a href="tel-aviv.geojson">tel-aviv.geojson</a></td><td>Tel Aviv</td><td>3</td><td>34</td><td>96 KB</td></tr>
+<tr><td><a href="tuen-mun.geojson">tuen-mun.geojson</a></td><td>Tuen Mun</td><td>12</td><td>68</td><td>457 KB</td></tr>
+<tr><td><a href="utrecht.geojson">utrecht.geojson</a></td><td>Utrecht</td><td>3</td><td>32</td><td>706 KB</td></tr>
+<tr><td><a href="valencia.geojson">valencia.geojson</a></td><td>Valencia</td><td>6</td><td>96</td><td>418 KB</td></tr>
+</table>
+</section>
+<p>Stand / as of: 2026-12-05</p>
+</main></body>
+</html>
