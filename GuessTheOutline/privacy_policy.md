@@ -27,9 +27,15 @@ Email: nkoepke.dev@gmail.com
 
 ## Android app
 
-The app runs entirely on your device. It has no permission to access the internet and does not transmit any data. Only the selected language, the colour scheme, the last region played per game mode and your game statistics (including the daily streak and the history of recent days), achievements and the collection of guessed maps are stored, and only locally on your device; they are deleted together with the app, and you can reset the statistics yourself on their page.
+The app runs entirely on your device. It has no permission to access the internet and does not transmit any data. Only your settings (such as language, theme, animations, sounds, colours, vibration and reminders including your own time), whether the instructions and a version's news have been shown, the last region played per game mode and your game statistics (including the daily streak, the history of recent days, coins, daily challenge results and time trial bests), achievements and the collection of guessed maps are stored; if "Show played maps less often" is on, also the recently shown maps per game mode. All of this stays only locally on your device; it is deleted together with the app, and you can reset the statistics and the settings yourself in the settings.
 
-Streak reminder: if notifications are allowed, the app reminds you shortly before midnight when your daily streak would otherwise end. On newer Android versions it only asks for permission to show notifications when you turn the reminder on on the "Statistics" page; you can turn it off there at any time. The app schedules the reminder with the system alarm; so that it survives a device restart, the app may set the alarm again when the device starts. For this it stores locally whether the reminder is on, the last counted day, the length of the streak and the times and texts of the notifications. No data is transmitted here either.
+Streak reminder: if notifications are allowed, the app reminds you shortly before midnight when your daily streak would otherwise end. On newer Android versions it only asks for permission to show notifications when you turn the reminder on on the "Statistics" or "Settings" page; you can turn it off there at any time, and in the settings each reminder individually. The app schedules the reminder with the system alarm; so that it survives a device restart, the app may set the alarm again when the device starts. For this it stores locally whether the reminder is on, the last counted day, the length of the streak and the times and texts of the notifications. No data is transmitted here either.
+
+Vibration: if you turn it on in the settings (it is off by default), the device vibrates briefly for correct and wrong answers. For this the app has permission to make the device vibrate; no data is stored or transmitted for it.
+
+Sharing: when you tap "Share", the app creates an image and a text with your result on the device and hands both to the app you choose in the share menu; the image stays in the app's cache until you share again. Nothing is shared without your tap.
+
+Widgets: if you add a widget of the app to your home screen, it shows information from your locally stored data: "Daily streak" the length of your streak and whether you have played today, "Statistics" your rounds of the last 14 days, "Daily challenge" the mode of the day and whether you have played it. For this the app keeps a copy of this information locally; it does not leave the device and is deleted together with the app.
 
 Storing them is necessary for the settings and features you use (§ 25 (2) no. 2 TDDDG). If you tap a link, for example in the info text, your browser opens; the privacy policy of the website you visit applies there.
 
@@ -41,7 +47,7 @@ This privacy policy and the pages for downloading the airport, station, metro an
 
 You have the right of access, rectification, erasure and restriction of processing as well as the right to object (Art. 15 to 21 GDPR), and you can lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). As the app does not store any personal data, there is usually no data about you. For questions, an email to the address above is sufficient.
 
-Last updated: December 6, 2026
+Last updated: December 9, 2026
 
 # Licences and notes
 
