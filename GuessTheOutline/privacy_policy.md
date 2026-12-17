@@ -29,7 +29,7 @@ Email: nkoepke.dev@gmail.com
 
 The app runs entirely on your device. It has no permission to access the internet and does not transmit any data. Only your settings (such as language, theme, animations, sounds, colours, vibration and reminders including your own time), whether the instructions and a version's news have been shown, the last region played per game mode and your game statistics (including the daily streak, the history of recent days, coins, daily challenge results and time trial bests), achievements and the collection of guessed maps are stored; if "Show played maps less often" is on, also the recently shown maps per game mode. All of this stays only locally on your device; it is deleted together with the app, and you can reset the statistics and the settings yourself in the settings.
 
-Streak reminder: if notifications are allowed, the app reminds you shortly before midnight when your daily streak would otherwise end. On newer Android versions it only asks for permission to show notifications when you turn the reminder on on the "Statistics" or "Settings" page; you can turn it off there at any time, and in the settings each reminder individually. The app schedules the reminder with the system alarm; so that it survives a device restart, the app may set the alarm again when the device starts. For this it stores locally whether the reminder is on, the last counted day, the length of the streak and the times and texts of the notifications. No data is transmitted here either.
+Streak reminder: if notifications are allowed, the app reminds you shortly before midnight when your daily streak would otherwise end. On newer Android versions it only asks for permission to show notifications when you turn the reminder on on the "Statistics" or "Settings" page; you can turn it off there at any time, and in the settings each reminder individually. The app schedules the reminder with the system alarm; if you allow “Alarms & reminders” in the device settings, it arrives exactly at the set time, otherwise Android may delay it by several minutes. so that it survives a device restart, the app may set the alarm again when the device starts. For this it stores locally whether the reminder is on, the last counted day, the length of the streak and the times and texts of the notifications. No data is transmitted here either.
 
 Vibration: if you turn it on in the settings (it is off by default), the device vibrates briefly for correct and wrong answers. For this the app has permission to make the device vibrate; no data is stored or transmitted for it.
 
@@ -47,7 +47,7 @@ This privacy policy and the pages for downloading the airport, station, metro an
 
 You have the right of access, rectification, erasure and restriction of processing as well as the right to object (Art. 15 to 21 GDPR), and you can lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). As the app does not store any personal data, there is usually no data about you. For questions, an email to the address above is sufficient.
 
-Last updated: December 9, 2026
+Last updated: December 17, 2026
 
 # Licences and notes
 
@@ -55,7 +55,7 @@ Last updated: December 9, 2026
 
 Countries, borders, rivers, lakes, railways and roads: Made with Natural Earth. Free vector and raster map data @ [naturalearthdata.com](https://www.naturalearthdata.com). The data is in the public domain; a few faulty names were corrected.
 
-Outlines of Andorra, Gibraltar, Guernsey, the Isle of Man, Jersey, Liechtenstein, Luxembourg, Malta, Monaco, San Marino and Vatican City: © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The outlines derived from this data are also available under the ODbL and can be downloaded here: [osm\_microstates.geojson](https://nkoepke.github.io/GuessTheOutline/publication_data/osm_microstates.geojson).
+Outlines of Andorra, Gibraltar, Guernsey, the Isle of Man, Jersey, Liechtenstein, Luxembourg, Malta, Monaco, San Marino and Vatican City as well as of 42 small island states and territories (such as Barbados, Nauru, Singapore, Saint Lucia and Tonga): © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The outlines derived from this data are also available under the ODbL and can be downloaded here: [osm\_microstates.geojson](https://nkoepke.github.io/GuessTheOutline/publication_data/osm_microstates.geojson).
 
 Airports: outlines of runways, taxiways, buildings and grounds © [OpenStreetMap contributors](https://www.openstreetmap.org/copyright), Open Database License (ODbL) 1.0. The airport data derived from it is also available under the ODbL and can be downloaded here: [airport data](https://github.com/nkoepke/nkoepke.github.io/tree/main/GuessTheOutline/publication_data/airports). Airport list: [OurAirports](https://ourairports.com) (public domain); names and passenger numbers: [Wikidata](https://www.wikidata.org) (CC0).
 
