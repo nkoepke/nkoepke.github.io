@@ -15,7 +15,7 @@ Responsible for content pursuant to § 18 (2) MStV: Nils Köpke
 
 ## In short
 
-The Guess the Outline app does not collect any personal data. There are no user accounts, no ads, no tracking, no analytics and no cookies. Running games are not stored permanently; your game statistics, achievements and collection are stored on your device only.
+The Guess the Outline app does not collect any personal data. There are no user accounts, no ads, no tracking, no analytics and no cookies. Running games are not stored permanently; your game statistics, achievements and collection are stored on your device only – and, if you use Android backup, in its backup storage (see “Android app”).
 
 ## Controller
 
@@ -27,7 +27,9 @@ Email: nkoepke.dev@gmail.com
 
 ## Android app
 
-The app runs entirely on your device. It has no permission to access the internet and does not transmit any data. Only your settings (such as language, theme, animations, sounds, colours, vibration and reminders including your own time), whether the instructions and a version's news have been shown, the last region played per game mode and your game statistics (including the daily streak, the history of recent days, coins, daily challenge results and time trial bests), achievements and the collection of guessed maps are stored; if "Show played maps less often" is on, also the recently shown maps per game mode. All of this stays only locally on your device; it is deleted together with the app, and you can reset the statistics and the settings yourself in the settings.
+The app runs entirely on your device. It has no permission to access the internet and does not transmit any data. Only your settings (such as language, theme, animations, sounds, colours, vibration and reminders including your own time), whether the instructions and a version's news have been shown, the last region played per game mode and your game statistics (including the daily streak, the history of recent days, coins, daily challenge results and time trial bests), achievements, the collection of guessed maps and whether the weekly recap has been shown are stored; if "Show played maps less often" is on, also the recently shown maps per game mode. All of this stays on your device (for backup see below); it is deleted together with the app, and you can reset the statistics and the settings yourself in the settings.
+
+Backup: so that your progress survives a phone change or a reinstall, the app keeps a copy of the information above as a file in its own storage and releases only this file for Android backup. If backup is turned on in your device settings, Android transfers it encrypted to the backup storage of your Google account, or directly to your new device when you switch phones, and restores it after a reinstall. The app itself transmits nothing and has no access to your account; Google's privacy policy applies to the backup. You can turn it off in your device settings (usually under “Google” › “Backup”).
 
 Streak reminder: if notifications are allowed, the app reminds you shortly before midnight when your daily streak would otherwise end. On newer Android versions it only asks for permission to show notifications when you turn the reminder on on the "Statistics" or "Settings" page; you can turn it off there at any time, and in the settings each reminder individually. The app schedules the reminder with the system alarm; if you allow “Alarms & reminders” in the device settings, it arrives exactly at the set time, otherwise Android may delay it by several minutes. so that it survives a device restart, the app may set the alarm again when the device starts. For this it stores locally whether the reminder is on, the last counted day, the length of the streak and the times and texts of the notifications. No data is transmitted here either.
 
@@ -47,7 +49,7 @@ This privacy policy and the pages for downloading the airport, station, metro an
 
 You have the right of access, rectification, erasure and restriction of processing as well as the right to object (Art. 15 to 21 GDPR), and you can lodge a complaint with a data protection supervisory authority (Art. 77 GDPR). As the app does not store any personal data, there is usually no data about you. For questions, an email to the address above is sufficient.
 
-Last updated: December 17, 2026
+Last updated: December 22, 2026
 
 # Licences and notes
 
